@@ -11894,6 +11894,12 @@
       "champion": "Olympic Club"
     },
     {
+      "year": 2026,
+      "season": "summer",
+      "division": "Men's Field",
+      "champion": "San Francisco Lacrosse Club"
+    },
+    {
       "year": 2025,
       "season": "summer",
       "division": "Men's Field",
@@ -12048,5 +12054,5 @@
       }
     ]
   },
-  "fetchedAt": "2026-12-07T18:07:09.987Z"
+  "fetchedAt": "2026-12-10T21:46:21.613Z"
 }
